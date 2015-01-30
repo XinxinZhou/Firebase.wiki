@@ -55,3 +55,14 @@ snap.forEach(function(ss) {   //可见snap就是一个数组，可以使用forea
 }
 
 });
+
+
+先做好用户验证，设计好数据库以及安全规则，再开发
+firebase有内置的email & password 认证，以及第三方  Facebook, Twitter, GitHub, and Google 的账户认证。
+
+If you have existing server-side authentication or single sign-on, you can also easily integrate it with Firebase. Download one of our helper libraries to generate authentication tokens on your own servers. (啥来的)
+
+https://www.firebase.com/docs/web/guide/user-auth.html：
+Custom， 订制服务端验证方式。给管理员账户用。
+email&password, 给客户端用.
+Anonymous,给匿名用户用。
