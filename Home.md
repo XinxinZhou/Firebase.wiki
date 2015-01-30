@@ -46,3 +46,12 @@ index-example:
 
 var ref = new Firebase("https://docs-examples.firebaseio.com/web/org/users/mchen/groups/alpha")
 可以通过url，访问到具体哪一个level的数据.
+
+
+ref.once('value', function(snap) {
+
+snap.forEach(function(ss) {   //可见snap就是一个数组，可以使用foreach来访问每一个节点.
+ 
+}
+
+});
