@@ -19,7 +19,7 @@ snapshot.key = 20150129.
 
 When we fetch data for a node in Firebase, we also retrieve all of its child nodes.
 
-有的时候，冗余是必要的，比如user 与 group, 是多对多的关系。
+有的时候，冗余是必要的，比如user 与 group, 是多对多的关系。 可以在大的范围,比如group,存放对小的元素的索引。
 
 index-example:
 
