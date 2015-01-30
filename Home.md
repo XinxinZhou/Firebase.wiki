@@ -43,3 +43,6 @@ index-example:
    }
  }
 }
+
+var ref = new Firebase("https://docs-examples.firebaseio.com/web/org/users/mchen/groups/alpha")
+可以通过url，访问到具体哪一个level的数据.
