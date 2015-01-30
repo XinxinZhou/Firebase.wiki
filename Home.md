@@ -18,3 +18,28 @@ myDataRef.**once**('child_added', function(snapshot) ， once 只返回最近一
 snapshot.key = 20150129.
 
 When we fetch data for a node in Firebase, we also retrieve all of its child nodes.
+
+有的时候，冗余是必要的，比如user 与 group, 是多对多的关系。
+
+index-example:
+
+ {
+"users": {
+"mchen": {
+"name": "Mary Chen",
+// index Mary's groups in her profile
+"groups": {
+// the value here doesn't matter, just that the key exists
+"alpha": true,
+"charlie": true
+}
+},
+...
+},
+"groups": { 
+  "alpha": {
+    "member: { "mchen"
+     }
+   }
+ }
+}
