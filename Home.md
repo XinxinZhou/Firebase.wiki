@@ -66,3 +66,19 @@ https://www.firebase.com/docs/web/guide/user-auth.html：
 Custom， 订制服务端验证方式。给管理员账户用。
 email&password, 给客户端用.
 Anonymous,给匿名用户用。
+
+
+***
+
+{
+    "rules": {
+      "users": {
+        "$uid": {
+         ".read": "auth.uid != null && auth.uid == $uid",
+         ".write": "auth.uid != null && auth.uid == $uid"
+        }
+      }
+    }
+}
+
+权限设置，用户只能访问所属权限内的信息？
