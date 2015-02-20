@@ -13,7 +13,7 @@ JS 控制 HTML.
 
 
 ***
-
+JS 控制时间.
 
  /*
 		  var myTime = ""+mydate.getFullYear();
