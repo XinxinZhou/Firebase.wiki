@@ -22,7 +22,6 @@
             }
             console.log("headicons",headicons);  
         };
-</script>`
+</script>
 
-<input type="file" accept="image/*" capture="camera" id="photo-upload" multiple>
-
+<input type="file" accept="image/*" capture="camera" id="photo-upload" multiple>`
